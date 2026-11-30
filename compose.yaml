@@ -1,0 +1,7 @@
+﻿services:
+  pi-project:
+    image: pi-project
+    build:
+      context: .
+      dockerfile: PI-Project/Dockerfile
+
