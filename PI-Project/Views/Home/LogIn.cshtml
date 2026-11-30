@@ -1,0 +1,26 @@
+<div class="container">
+    <div class="row align-items-start">
+        <div class="col align-middle">
+            <h1 class="align-middle">Log in</h1>
+        </div>
+        <div class="col">
+            <div class="bg-light border rounded">
+                <form action="" class="pb-2 pt-1">
+                    <div class="mb-3 m-3 form-floating">
+                        <input type="text" id="usernameInput" class="form-control">
+                        <label for="usernameInput">Username or email address</label>
+                    </div>
+                    <div class="mb-3 m-3 form-floating">
+                        <input type="email" id="passwordInput" class="form-control">
+                        <label for="passwordInput">Password</label>
+                    </div>
+                    <div class="mb-3 m-3">
+                        <button class="btn btn-primary" type="submit">Log In</button>
+                    </div>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item m-3" asp-controller="Home" asp-action="Register">Register a new account</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
