@@ -14,4 +14,10 @@
       </Content>
     </ItemGroup>
 
+    <ItemGroup>
+      <None Include="wwwroot\images\placeholder.svg" />
+      <None Include="wwwroot\images\placeholder128.png" />
+      <None Include="wwwroot\images\placeholder64.png" />
+    </ItemGroup>
+
 </Project>
