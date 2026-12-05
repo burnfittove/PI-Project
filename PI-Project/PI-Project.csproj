@@ -20,4 +20,8 @@
       <None Include="wwwroot\images\placeholder64.png" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="wwwroot\FileDatabase\" />
+    </ItemGroup>
+
 </Project>
