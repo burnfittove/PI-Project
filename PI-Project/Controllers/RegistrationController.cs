@@ -3,6 +3,7 @@ using PI_Project_domain;
 using PI_Project_domain.DTOs.User;
 using PI_Project_domain.Entities;
 using PI_Project_domain.Interfaces;
+using PI_Project.Security;
 
 namespace PI_Project.Controllers;
 
@@ -21,11 +22,13 @@ public class RegistrationController(IUserRepository _userRepository) : Controlle
             return null;
         }
 
+        var pwdHash = PasswordHashProvider.GetHash(password);
+        
         var user = new User
         {
             Username = username,
             Email = email,
-            PwdHash = password
+            PwdHash = pwdHash
         };
         
         userRepository.CreateAsync(user, cancellationToken);
