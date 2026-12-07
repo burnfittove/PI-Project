@@ -5,17 +5,17 @@
         </div>
         <div class="col">
             <div class="bg-dark-subtle border rounded">
-                <form action="" class="pb-2 pt-1">
+                <form class="pb-2 pt-1" method="post" asp-controller="Registration" asp-action="Register">
                     <div class="mb-3 m-3 form-floating">
-                        <input type="email" id="emailInput" class="form-control">
+                        <input type="email" id="emailInput" class="form-control" name="email">
                         <label for="emailInput">Email address</label>
                     </div>
                     <div class="mb-3 m-3 form-floating">
-                        <input type="email" id="usernameInput" class="form-control">
+                        <input type="text" id="usernameInput" class="form-control" name="username">
                         <label for="usernameInput">Username</label>
                     </div>
                     <div class="mb-3 m-3 form-floating">
-                        <input type="email" id="passwordInput" class="form-control">
+                        <input type="password" id="passwordInput" class="form-control" name="password">
                         <label for="passwordInput">Password</label>
                     </div>
                     <div class="m-3 form-check">
@@ -29,7 +29,7 @@
                         <label for="receivePromos">Receive promotional material (optional)</label>
                     </div>
                     <div class="mb-3 m-3">
-                        <button class="btn btn-primary" type="submit">Register</button>
+                        <button class="btn btn-primary" type="submit" >Register</button>
                     </div>
                 </form>
             </div>

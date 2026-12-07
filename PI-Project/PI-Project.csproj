@@ -24,4 +24,9 @@
       <Folder Include="wwwroot\FileDatabase\" />
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\PI-Project-dal\PI-Project-dal.csproj" />
+      <ProjectReference Include="..\PI-Project-domain\PI-Project-domain.csproj" />
+    </ItemGroup>
+
 </Project>
