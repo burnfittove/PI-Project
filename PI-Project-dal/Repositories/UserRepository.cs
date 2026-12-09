@@ -1,26 +1,21 @@
 using PI_Project_domain.Entities;
 using PI_Project_domain.Interfaces;
-using System.IO;
 
 namespace PI_Project_dal.Repositories;
 
-public class UserRepository : IUserRepository
+public class UserRepository : BaseFileRepository<User>, IUserRepository
 {
-    private string path = "../PI-Project/wwwroot/FileDatabase/UserTable.txt";
-    
-    public async Task<User?> ReturnByIdAsync(int id, CancellationToken cancellationToken = default)
-    {
-        var lines = await File.ReadAllLinesAsync(path, cancellationToken);
-        foreach (var line in lines)
-        {
-            Console.WriteLine(line);
-        }
-        return await Task.FromResult(new User());
-    }
+    protected override string FilePath => "../PI-Project/wwwroot/FileDatabase/UserTable.txt";
 
-    public async Task<User> CreateAsync(User entity, CancellationToken cancellationToken = default)
+    protected override User Parse(string line)
     {
-        await File.AppendAllLinesAsync(path, new[] { entity.ToString() }, cancellationToken);
-        return entity;
+        var parts = line.Split(';');
+        return new User
+        {
+            Id = int.Parse(parts[0]),
+            Username = parts[1],
+            Email = parts[2],
+            PwdHash = parts[3]
+        };
     }
 }

@@ -1,37 +1,39 @@
 using Microsoft.AspNetCore.Mvc;
-using PI_Project_domain;
-using PI_Project_domain.DTOs.User;
 using PI_Project_domain.Entities;
 using PI_Project_domain.Interfaces;
 using PI_Project.Security;
 
 namespace PI_Project.Controllers;
 
-public class RegistrationController(IUserRepository _userRepository) : Controller
+public class RegistrationController(
+    IUserRepository _userRepository,
+    IEnumerable<IUserValidationRule> _rules) : Controller
 {
-    private readonly IUserRepository userRepository = _userRepository;
-    
     [HttpPost]
     [ActionName("Register")]
-    public IActionResult RegisterPost(string username, string email, string password, CancellationToken cancellationToken = default)
+    public async Task<IActionResult> RegisterPost(
+        string username, string email, string password,
+        CancellationToken cancellationToken = default)
     {
-        if (string.IsNullOrWhiteSpace(username) ||
-            string.IsNullOrWhiteSpace(email) ||
-            string.IsNullOrWhiteSpace(password))
-        {
-            return null;
-        }
-
-        var pwdHash = PasswordHashProvider.GetHash(password);
-        
         var user = new User
         {
             Username = username,
             Email = email,
-            PwdHash = pwdHash
+            PwdHash = PasswordHashProvider.GetHash(password ?? "")
         };
-        
-        userRepository.CreateAsync(user, cancellationToken);
-        return View();
+
+        var errors = _rules
+            .Select(rule => rule.Validate(user))
+            .Where(error => error != null)
+            .ToList();
+
+        if (errors.Count > 0)
+        {
+            ViewBag.Errors = errors;
+            return View("Register");
+        }
+
+        await _userRepository.CreateAsync(user, cancellationToken);
+        return View("Register");
     }
 }

@@ -1,5 +1,6 @@
 using PI_Project_dal.Repositories;
 using PI_Project_domain.Interfaces;
+using PI_Project_domain.Validation;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,6 +8,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 builder.Services.AddScoped<IUserRepository, UserRepository>();
+builder.Services.AddScoped<IUserValidationRule, UsernameRequiredRule>();
+builder.Services.AddScoped<IUserValidationRule, EmailFormatRule>();
 
 var app = builder.Build();
 
