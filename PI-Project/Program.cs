@@ -11,6 +11,8 @@ builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<IUserValidationRule, UsernameRequiredRule>();
 builder.Services.AddScoped<IUserValidationRule, EmailFormatRule>();
 
+builder.Logging.AddConsole();
+
 var app = builder.Build();
 
 
