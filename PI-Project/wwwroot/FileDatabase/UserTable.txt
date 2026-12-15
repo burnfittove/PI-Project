@@ -1,4 +1,5 @@
 0;test;test@test.com;qy0Cg4ncpdrsw+vKf7Lt9IW5kZ++JmST1zDNkIeIelY=;
 0;login;login@gmail.com;fCqOeunouXDqNlQ8gECR0gjNVidTVAoQGiesTUUz5os=;
 0;login;login@gmail.com;djxYgsV6jelNK+N/vpG3HJtKxjbI3kkwSeyTPVFvLIo=;
+0;LogTest;log.test@local.com;dkYt3fxDQUpEwuWJa3YU3hxuS54kZxR2+zyC9CMvRsY=;
 0;asda;didi@gmail.com;3WM9urqc8DMqLOQQ84cZvCQZtY0vwx9bWqRYJ+8kmRo=;

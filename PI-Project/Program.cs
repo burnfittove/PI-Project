@@ -12,6 +12,8 @@ builder.Services.AddScoped<IUserValidationRule, UsernameRequiredRule>();
 builder.Services.AddScoped<IUserValidationRule, EmailFormatRule>();
 builder.Services.AddScoped<IUserValidationRule, UsernameLengthRule>();
 
+builder.Logging.AddConsole();
+
 var app = builder.Build();
 
 
