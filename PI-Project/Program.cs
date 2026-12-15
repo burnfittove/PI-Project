@@ -10,6 +10,7 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<IUserValidationRule, UsernameRequiredRule>();
 builder.Services.AddScoped<IUserValidationRule, EmailFormatRule>();
+builder.Services.AddScoped<IUserValidationRule, UsernameLengthRule>();
 
 var app = builder.Build();
 
