@@ -1,42 +1,41 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@using PI_Project_domain.Entities
+@model IReadOnlyList<GameListing>
+@{
+    ViewData["Title"] = "Game listings";
+    var sort = ViewData["Sort"] as string;
 }
 
-<div class="text-center">
-    <h1 class="display-4">@ViewData["Title"]</h1>
-    <h4>Feel free to look around for potential games!</h4>
-    <p class="mb-3 mt-5">Work in progress</p>
-    <div class="container w-100 mx-0 px-0">
-        <div class="row">
-            <div class="col border">
-                <h2 class="py-3">Filters</h2>
-            </div>
-            <div class="col-lg-10 col-md-10 border">
-                
-                <ul class="list-unstyled">
-                    <li class="media mt-3 d-flex flex-row">
-                        <img src="./images/placeholder128.png" alt="Placeholder image" class="pr-2 pe-lg-2 py-1 py-lg-1">
-                        <div class="media-body text-start">
-                            <h5 class="mt-0 mb-1"><a href="">Advertisement</a></h5>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere non, veniam. A dicta fugiat illum possimus suscipit. Maiores ratione, voluptatum!</p>
-                        </div>
-                    </li>
-                    <li class="media mt-3 d-flex flex-row">
-                        <img src="./images/placeholder128.png" alt="Placeholder image" class="pr-2 pe-lg-2 py-1 py-lg-1">
-                        <div class="media-body text-start">
-                            <h5 class="mt-0 mb-1"><a href="">Advertisement</a></h5>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cupiditate dignissimos impedit labore nesciunt omnis quod recusandae repudiandae saepe, tempora voluptatem!</p>
-                        </div>
-                    </li>
-                    <li class="media mt-3 d-flex flex-row">
-                        <img src="./images/placeholder128.png" alt="Placeholder image" class="pr-2 pe-lg-2 py-1 py-lg-1">
-                        <div class="media-body text-start">
-                            <h5 class="mt-0 mb-1"><a href="">Advertisement</a></h5>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda doloribus eius inventore minima natus nobis nulla repellat sequi, suscipit voluptatum!</p>
-                        </div>
-                    </li>
-                </ul>
-            </div>
+<div class="mx-auto py-4" style="max-width: 860px">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+        <div>
+            <h1 class="h2 fw-bold mb-1">Game listings</h1>
+            <p class="text-secondary mb-0">Sample listings · Distances from Zagreb</p>
         </div>
+        <form method="get" asp-action="Index" class="d-flex align-items-center gap-2">
+            <label for="sort" class="text-nowrap">Sort by</label>
+            <select id="sort" name="sort" class="form-select">
+                <option value="nearest">Nearest first</option>
+                <option value="newest" selected="@(sort == "newest")">Newest first</option>
+                <option value="title" selected="@(sort == "title")">Title A–Z</option>
+            </select>
+            <button type="submit" class="btn btn-primary px-3">Apply</button>
+        </form>
     </div>
+
+    <ul class="list-group" id="game-listings">
+        @foreach (var listing in Model)
+        {
+            <li class="list-group-item d-flex justify-content-between align-items-center gap-2 p-3">
+                <div>
+                    <h2 class="h5 mb-1">@listing.Title</h2>
+                    <span class="badge text-bg-light border">@listing.Platform</span>
+                    <small class="text-secondary ms-1">@listing.PostedOn.ToString("dd.MM.yyyy.")</small>
+                </div>
+                <div class="text-end">
+                    <div class="fw-semibold">@listing.City</div>
+                    <span class="text-secondary">@listing.DistanceKm km</span>
+                </div>
+            </li>
+        }
+    </ul>
 </div>
