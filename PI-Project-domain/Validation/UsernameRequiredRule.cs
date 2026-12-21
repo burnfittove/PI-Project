@@ -7,5 +7,5 @@ namespace PI_Project_domain.Validation;
 public class UsernameRequiredRule : IUserValidationRule
 {
     public bool? Validate(UserCreateDto user)
-        => string.IsNullOrWhiteSpace(user.Username);
+        => !string.IsNullOrWhiteSpace(user.Username);
 }

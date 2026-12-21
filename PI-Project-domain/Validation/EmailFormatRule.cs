@@ -7,5 +7,5 @@ namespace PI_Project_domain.Validation;
 public class EmailFormatRule : IUserValidationRule
 {
     public bool? Validate(UserCreateDto user)
-        => user.Email?.Contains('@') == true;
+        => user.Email?.Contains('@');
 }
