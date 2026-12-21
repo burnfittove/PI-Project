@@ -5,5 +5,5 @@ namespace PI_Project_domain.Interfaces;
 
 public interface IUserValidationRule
 {
-    bool? Validate(UserCreateDto user);
+    string? Validate(UserCreateDto user);
 }
