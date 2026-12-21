@@ -1,5 +1,7 @@
 ﻿using PI_Project_domain.Interfaces;
 using NSubstitute;
+using PI_Project_domain;
+using PI_Project_domain.DTOs.User;
 using PI_Project_domain.Entities;
 using PI_Project.Security;
 
@@ -7,27 +9,31 @@ namespace PI_Project_test;
 
 public class Tests
 {
-    private IUserRepository mockUserRepository;
-    
     [SetUp]
     public void Setup()
     {
-        mockUserRepository = Substitute.For<IUserRepository>();
     }
-
+    
     [Test]
-    public void CheckUserRepository_ShouldReturnUser_IfSuccessful()
+    public void CheckPwdHash_ShouldReturnZero_When44Characters()
     {
         // ### Arrange ###
-        var user = new User
-        {
-            Id = 1,
-            Email = "unit.test@t.org",
-            PwdHash = PasswordHashProvider.GetHash(Guid.NewGuid().ToString()),
-            Username = "unitTestUser"
-        };
+        const string testPass1 = "testPassword1234";
+        const string testPass2 = "password";
+        const string testPass3 = "rea11yL0ngPa$$wrdW1thM4nyCharacter$!@/<.<";
+        var testPass4 = Guid.NewGuid().ToString();
+        const int hashedLength = 44;
 
-        var result = mockUserRepository.CreateAsync(user).Result;
-        Assert.That(result, Is.Not.Null);
+        // ### Act ###
+        var hashedPass1 = PasswordHashProvider.GetHash(testPass1);
+        var hashedPass2 = PasswordHashProvider.GetHash(testPass2);
+        var hashedPass3 = PasswordHashProvider.GetHash(testPass3);
+        var hashedPass4 = PasswordHashProvider.GetHash(testPass4);
+        
+        // ### Assert ###
+        Assert.That(hashedPass1.Length == hashedLength &&
+                    hashedPass2.Length == hashedLength &&
+                    hashedPass3.Length == hashedLength &&
+                    hashedPass4.Length == hashedLength, Is.True);
     }
 }
