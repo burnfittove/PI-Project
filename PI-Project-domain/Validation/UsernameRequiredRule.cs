@@ -6,6 +6,6 @@ namespace PI_Project_domain.Validation;
 
 public class UsernameRequiredRule : IUserValidationRule
 {
-    public string? Validate(UserCreateDto user)
-        => string.IsNullOrWhiteSpace(user.Username) ? "Korisničko ime je obavezno." : null;
+    public bool? Validate(UserCreateDto user)
+        => string.IsNullOrWhiteSpace(user.Username);
 }

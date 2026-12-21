@@ -6,6 +6,6 @@ namespace PI_Project_domain.Validation;
 
 public class EmailFormatRule : IUserValidationRule
 {
-    public string? Validate(UserCreateDto user)
-        => user.Email?.Contains('@') == true ? null : "Email nije ispravan.";
+    public bool? Validate(UserCreateDto user)
+        => user.Email?.Contains('@') == true;
 }

@@ -3,15 +3,20 @@ using NSubstitute;
 using PI_Project_domain;
 using PI_Project_domain.DTOs.User;
 using PI_Project_domain.Entities;
+using PI_Project_domain.Validation;
+using PI_Project.Controllers;
 using PI_Project.Security;
 
 namespace PI_Project_test;
 
 public class Tests
 {
+    private IUserValidationRule usernameRequiredRule;
+    
     [SetUp]
     public void Setup()
     {
+        usernameRequiredRule = Substitute.For<UsernameRequiredRule>();
     }
     
     [Test]
@@ -35,5 +40,21 @@ public class Tests
                     hashedPass2.Length == hashedLength &&
                     hashedPass3.Length == hashedLength &&
                     hashedPass4.Length == hashedLength, Is.True);
+    }
+
+    [Test]
+    public void CheckForEmptyUsername_ShouldReturnFalse_WhenUsernameEmpty()
+    {
+        var user = new UserCreateDto(
+            "unitTest_CheckForEmptyUsername",
+            "check.for.empty.username@t.t",
+            PasswordHashProvider.GetHash(Guid.NewGuid().ToString()));
+
+        var result = usernameRequiredRule.Validate(user);
+    }
+
+    [TearDown]
+    public void TearDown()
+    {
     }
 }

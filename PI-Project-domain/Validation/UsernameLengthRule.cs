@@ -9,12 +9,10 @@ namespace PI_Project_domain.Validation;
 /// </summary>
 public class UsernameLengthRule : IUserValidationRule
 {
-    public string? Validate(UserCreateDto user)
+    public bool? Validate(UserCreateDto user)
     {
         var max = Konfiguracija.Instance.VrijednostInt("korisnickoIme.maxDuljina", 50);
 
-        return user.Username?.Length > max
-            ? $"Korisničko ime smije imati najviše {max} znakova."
-            : null;
+        return user.Username?.Length > max;
     }
 }
