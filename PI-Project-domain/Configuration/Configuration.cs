@@ -17,7 +17,7 @@ public sealed class Konfiguracija
         {
             ["lozinka.minDuljina"] = "8",
             ["korisnickoIme.maxDuljina"] = "50",
-            ["baza.putanja"] = "../PI-Project/wwwroot/FileDatabase/UserTable.txt"
+            ["baza.putanja"] = Path.Combine(Directory.GetCurrentDirectory(), @"wwwroot/FileDatabase", "UserTable.txt")
         };
     }
 
