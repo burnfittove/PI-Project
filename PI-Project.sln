@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PI-Project-domain", "PI-Pro
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PI-Project-dal", "PI-Project-dal\PI-Project-dal.csproj", "{C8D8AB2F-3F8B-4192-A15D-B96115A47774}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PI-Project-test", "PI-Project-test\PI-Project-test.csproj", "{947E8756-BA0A-4867-9C92-92136C96C2E2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,5 +31,9 @@ Global
 		{C8D8AB2F-3F8B-4192-A15D-B96115A47774}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C8D8AB2F-3F8B-4192-A15D-B96115A47774}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C8D8AB2F-3F8B-4192-A15D-B96115A47774}.Release|Any CPU.Build.0 = Release|Any CPU
+		{947E8756-BA0A-4867-9C92-92136C96C2E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{947E8756-BA0A-4867-9C92-92136C96C2E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{947E8756-BA0A-4867-9C92-92136C96C2E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{947E8756-BA0A-4867-9C92-92136C96C2E2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
