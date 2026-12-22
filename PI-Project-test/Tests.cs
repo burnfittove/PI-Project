@@ -11,11 +11,15 @@ namespace PI_Project_test;
 public class Tests
 {
     private IUserValidationRule usernameRequiredRule;
+    private IUserValidationRule usernameLengthRule;
+    private IUserValidationRule emailFormatRule;
     
     [SetUp]
     public void Setup()
     {
         usernameRequiredRule = Substitute.For<UsernameRequiredRule>();
+        usernameLengthRule = Substitute.For<UsernameLengthRule>();
+        emailFormatRule = Substitute.For<EmailFormatRule>();
     }
     
     [Test]
@@ -50,6 +54,32 @@ public class Tests
             PasswordHashProvider.GetHash(Guid.NewGuid().ToString()));
         
         var result = usernameRequiredRule.Validate(user);
+        
+        Assert.That(result, Is.Not.Null);
+    }
+
+    [Test]
+    public void CheckForInvalidEmail_ShouldReturnNotNull_IfEmailIsInvalid()
+    {
+        var user = new UserCreateDto(
+            "unitTest_CheckForInvalidEmail",
+            "test",
+            PasswordHashProvider.GetHash(Guid.NewGuid().ToString()));
+        
+        var result = emailFormatRule.Validate(user);
+        
+        Assert.That(result, Is.Not.Null);
+    }
+    
+    [Test]
+    public void CheckForUsernameLength_ShouldReturnNotNull_IfUsernameIsLongerThanMax()
+    {
+        var user = new UserCreateDto(
+            "unitTest_CheckForUsernameLength_ShouldReturnNotNull_IfUsernameIsLongerThanMax",
+            "test@test.org",
+            PasswordHashProvider.GetHash(Guid.NewGuid().ToString()));
+        
+        var result = usernameLengthRule.Validate(user);
         
         Assert.That(result, Is.Not.Null);
     }
