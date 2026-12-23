@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{947E8756-BA0A-4867-9C92-92136C96C2E2}|PI-Project-test\\PI-Project-test.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project-test\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{947E8756-BA0A-4867-9C92-92136C96C2E2}|PI-Project-test\\PI-Project-test.csproj|solutionrelative:pi-project-test\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{947E8756-BA0A-4867-9C92-92136C96C2E2}|PI-Project-test\\PI-Project-test.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project-test\\pi-project-test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{947E8756-BA0A-4867-9C92-92136C96C2E2}|PI-Project-test\\PI-Project-test.csproj|solutionrelative:pi-project-test\\pi-project-test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{947E8756-BA0A-4867-9C92-92136C96C2E2}|PI-Project-test\\PI-Project-test.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project-test\\tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{947E8756-BA0A-4867-9C92-92136C96C2E2}|PI-Project-test\\PI-Project-test.csproj|solutionrelative:pi-project-test\\tests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9DF940A-BA06-4DB8-92EF-0308CAD70C35}|PI-Project\\PI-Project.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9DF940A-BA06-4DB8-92EF-0308CAD70C35}|PI-Project\\PI-Project.csproj|solutionrelative:pi-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B9DF940A-BA06-4DB8-92EF-0308CAD70C35}|PI-Project\\PI-Project.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B9DF940A-BA06-4DB8-92EF-0308CAD70C35}|PI-Project\\PI-Project.csproj|solutionrelative:pi-project\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C8D8AB2F-3F8B-4192-A15D-B96115A47774}|PI-Project-dal\\PI-Project-dal.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project-dal\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8D8AB2F-3F8B-4192-A15D-B96115A47774}|PI-Project-dal\\PI-Project-dal.csproj|solutionrelative:pi-project-dal\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B9DF940A-BA06-4DB8-92EF-0308CAD70C35}|PI-Project\\PI-Project.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B9DF940A-BA06-4DB8-92EF-0308CAD70C35}|PI-Project\\PI-Project.csproj|solutionrelative:pi-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{14A1A872-D79C-41C6-98F5-465BBEDCB41C}|PI-Project-domain\\PI-Project-domain.csproj|c:\\users\\bruno\\onedrive\\dokumenti\\some bullshit\\pi-project\\pi-project-domain\\configuration\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,11 +82,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-test\\IntegrationTests.cs",
+              "RelativeDocumentMoniker": "PI-Project-test\\IntegrationTests.cs",
+              "ToolTip": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-test\\IntegrationTests.cs",
+              "RelativeToolTip": "PI-Project-test\\IntegrationTests.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T01:36:18.21Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tests.cs",
+              "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-test\\Tests.cs",
+              "RelativeDocumentMoniker": "PI-Project-test\\Tests.cs",
+              "ToolTip": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-test\\Tests.cs",
+              "RelativeToolTip": "PI-Project-test\\Tests.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwCYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T01:33:42.308Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "PI-Project-test",
+              "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-test\\PI-Project-test.csproj",
+              "RelativeDocumentMoniker": "PI-Project-test\\PI-Project-test.csproj",
+              "ToolTip": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-test\\PI-Project-test.csproj",
+              "RelativeToolTip": "PI-Project-test\\PI-Project-test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T01:32:03.944Z",
+              "EditorCaption": "",
+              "OwnerCaption": "PI-Project-test"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "ListingSort.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Sorting\\ListingSort.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Sorting\\ListingSort.cs",
@@ -83,12 +137,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:04:59.633Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 8,
               "Title": "GameListing.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Entities\\GameListing.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Entities\\GameListing.cs",
@@ -97,12 +150,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T10:00:09.942Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Configuration.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Configuration\\Configuration.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Configuration\\Configuration.cs",
@@ -111,12 +163,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T11:38:53.352Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "UsernameRequiredRule.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Validation\\UsernameRequiredRule.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Validation\\UsernameRequiredRule.cs",
@@ -129,7 +180,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-dal\\Repositories\\UserRepository.cs",
               "RelativeDocumentMoniker": "PI-Project-dal\\Repositories\\UserRepository.cs",
@@ -138,12 +189,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T00:10:14.609Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "IBaseRepository.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Interfaces\\IBaseRepository.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Interfaces\\IBaseRepository.cs",
@@ -156,7 +206,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Interfaces\\IUserRepository.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Interfaces\\IUserRepository.cs",
@@ -169,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "PI-Project\\Controllers\\HomeController.cs",
@@ -189,7 +239,7 @@
               "RelativeDocumentMoniker": "PI-Project\\Program.cs",
               "ToolTip": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project\\Program.cs",
               "RelativeToolTip": "PI-Project\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T00:09:35.279Z",
               "EditorCaption": "",
@@ -197,7 +247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "IUserValidationRule.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Interfaces\\IUserValidationRule.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Interfaces\\IUserValidationRule.cs",
@@ -210,7 +260,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "RegistrationController.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project\\Controllers\\RegistrationController.cs",
               "RelativeDocumentMoniker": "PI-Project\\Controllers\\RegistrationController.cs",
@@ -219,12 +269,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T00:09:47.31Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "UsernameLengthRule.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Validation\\UsernameLengthRule.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Validation\\UsernameLengthRule.cs",
@@ -237,7 +286,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "PI-Project-domain",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\PI-Project-domain.csproj",
               "RelativeDocumentMoniker": "PI-Project-domain\\PI-Project-domain.csproj",
@@ -246,11 +295,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-09T00:08:36.658Z",
+              "EditorCaption": "",
               "OwnerCaption": "PI-Project-domain"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "BaseFileRepository.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-dal\\Repositories\\BaseFileRepository.cs",
               "RelativeDocumentMoniker": "PI-Project-dal\\Repositories\\BaseFileRepository.cs",
@@ -263,7 +313,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "EmailFormatRule.cs",
               "DocumentMoniker": "C:\\Users\\bruno\\OneDrive\\Dokumenti\\Some bullshit\\PI-Project\\PI-Project-domain\\Validation\\EmailFormatRule.cs",
               "RelativeDocumentMoniker": "PI-Project-domain\\Validation\\EmailFormatRule.cs",

@@ -16,6 +16,8 @@
         <PackageReference Include="NUnit" Version="4.3.2" />
         <PackageReference Include="NUnit.Analyzers" Version="4.7.0" />
         <PackageReference Include="NUnit3TestAdapter" Version="5.0.0" />
+        <!-- WebApplicationFactory za integracijske testove -->
+        <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.0" />
     </ItemGroup>
 
     <ItemGroup>
@@ -25,6 +27,8 @@
     <ItemGroup>
       <ProjectReference Include="..\PI-Project-domain\PI-Project-domain.csproj" />
       <ProjectReference Include="..\PI-Project\PI-Project.csproj" />
+      <!-- integracijski testovi koriste pravi UserRepository iz DAL sloja -->
+      <ProjectReference Include="..\PI-Project-dal\PI-Project-dal.csproj" />
     </ItemGroup>
 
 </Project>
