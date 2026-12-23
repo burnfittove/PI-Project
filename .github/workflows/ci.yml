@@ -1,0 +1,75 @@
+# Pokrece se automatski na svaki push i svaki pull request:
+
+name: CI
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master, develop ]
+  workflow_dispatch:        # omogucuje rucno pokretanje iz Actions taba
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1) Dohvati kod iz repozitorija
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # 2) Instaliraj .NET SDK
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      # 3) Skini NuGet pakete
+      - name: Restore
+        run: dotnet restore PI-Project.sln
+
+      # 4) Prevedi rjesenje. --no-restore jer je restore vec gotov.
+      - name: Build
+        run: dotnet build PI-Project.sln --configuration Release --no-restore
+
+      # 5) Pokreni SVE testove (unit + integracijske) i izmjeri pokrivenost.
+      #    Ako bilo koji test padne, build pada i dalje se ne ide.
+      - name: Test + coverage
+        run: >
+          dotnet test PI-Project.sln
+          --configuration Release
+          --no-build
+          --logger "trx;LogFileName=test-results.trx"
+          --collect:"XPlat Code Coverage"
+          --results-directory ./TestResults
+
+      # 6) Pretvori strojni Cobertura XML u citljiv HTML izvjestaj.
+      #    always() = napravi izvjestaj i kad neki test padne.
+      - name: Generate HTML coverage report
+        if: always()
+        run: |
+          dotnet tool install --global dotnet-reportgenerator-globaltool
+          reportgenerator \
+            -reports:"./TestResults/**/coverage.cobertura.xml" \
+            -targetdir:"./CoverageReport" \
+            -reporttypes:"Html;TextSummary"
+
+      # 7) Ispisi postotke u log, da se vide odmah u Actions tabu
+      - name: Print coverage summary
+        if: always()
+        run: cat ./CoverageReport/Summary.txt
+
+      # 8) Spremi izvjestaje kao artefakte (skidaju se s GitHuba)
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: ./TestResults/**/*.trx
+
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: ./CoverageReport
